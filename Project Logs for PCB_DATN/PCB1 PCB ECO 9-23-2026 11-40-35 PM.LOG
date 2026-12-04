@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=BOOT Pin=ts-25
+Change Net Name : Old Net Name=BOOT New Net Name=GND
+Added Rule: Name=Schematic Supply Nets_3

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=V_MOSFET Pin=P2-1
+Removed Pin From Net: NetName=GND_LOAD1 Pin=P2-2
+Added Pin To Net: NetName=GND_LOAD1 Pin=P2-1
+Added Pin To Net: NetName=V_MOSFET Pin=P2-2
+Added Member To Class: ClassName=SheetPCB Member=Component P2 CON 2 EDG5.08

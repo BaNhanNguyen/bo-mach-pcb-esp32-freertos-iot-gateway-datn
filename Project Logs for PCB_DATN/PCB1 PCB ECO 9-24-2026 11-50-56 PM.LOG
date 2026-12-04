@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MOSFET2 Pin=ts1-27
+Removed Pin From Net: NetName=MOSFET1 Pin=ts1-28
+Added Pin To Net: NetName=MOSFET1 Pin=ts1-27
+Added Pin To Net: NetName=MOSFET2 Pin=ts1-28
